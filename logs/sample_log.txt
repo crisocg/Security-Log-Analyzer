@@ -1,0 +1,7 @@
+2026-06-01 08:00:15 INFO User admin logged in successfully from 192.168.1.10
+2026-06-01 08:05:32 WARNING Failed login attempt for user root from 10.10.10.25
+2026-06-01 08:06:02 WARNING Failed login attempt for user root from 10.10.10.25
+2026-06-01 08:07:45 CRITICAL Account locked: root
+2026-06-01 09:15:21 INFO User jsmith logged in successfully from 192.168.1.55
+2026-06-01 09:30:01 WARNING Failed login attempt for user administrator from 172.16.1.50
+2026-06-01 09:31:15 INFO User administrator logged in successfully from 172.16.1.50
